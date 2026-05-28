@@ -89,4 +89,4 @@ Some important insights observed from the dashboard:
 * Interactive filters allow detailed drill-down analysis
 
 6. Screenshot / Demos
-![Dashboard preview]()
+![Dashboard preview](https://github.com/aditimittal-lgtm/Student-Performance-Analysis-Dashboard/blob/main/Student%20Analysis%20Performance.jpeg)
